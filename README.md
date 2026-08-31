@@ -1,6 +1,12 @@
 # Pitch Online — Desktop Downloads
 
-Installers for **[Pitch Online](https://pitch.ac)** (formerly Pitch Royale), the classic 4-point card game.
+**[Pitch Online](https://pitch.ac)** is a free live **4-point Pitch** card game — also known as **Setback**, **High-Low-Jack**, and **Smear** (Schmier). Live matchmaking, private rooms, and solo vs bots. Same tables on web, iOS, Mac, and Windows.
+
+- Play in the browser: **[pitch.ac](https://pitch.ac)**
+- iOS: **[Pitch - Play with Friends](https://apps.apple.com/app/id6795181233)** on the App Store (Setback, High Low Jack, Smear)
+- Mac and Windows installers are below (this repo)
+
+Formerly Pitch Royale.
 
 Always-current download links:
 
